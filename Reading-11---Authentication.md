@@ -36,5 +36,6 @@ http://www.google.com:search@example.com/
 which would query the host example.com, not google.com.  
 
 
-[JSON web tokens](https://jwt.io/introduction/)
+[JSON web tokens](https://jwt.io/introduction/)  
+
 [auth cheat sheet](https://github.com/OWASP/CheatSheetSeries)
